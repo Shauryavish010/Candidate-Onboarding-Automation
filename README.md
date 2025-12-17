@@ -23,4 +23,4 @@ HR teams manually store candidate data and send emails, which is repetitive and 
 3. Install dependencies
 4. Run:
 ```bash
-python app.py
+python main.py
